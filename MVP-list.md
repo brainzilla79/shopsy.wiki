@@ -1,5 +1,5 @@
 # MVP list 
-=======
+
 
 ## 1. Hosting on Heroku
 
