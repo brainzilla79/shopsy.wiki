@@ -4,3 +4,4 @@ Welcome to the etsy-clone wiki!
 ***
 
 * [MVP list](https://github.com/brainzilla79/etsy-clone/wiki/MVP-list)
+[Component Hierarchy](https://github.com/brainzilla79/etsy-clone/wiki/Component-Hierarchy)
