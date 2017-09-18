@@ -8,3 +8,4 @@ Welcome to the etsy-clone wiki!
 * [Database Schema](https://github.com/brainzilla79/etsy-clone/wiki/Database-Schema)
 * [Routes](https://github.com/brainzilla79/etsy-clone/wiki/Routes)
 * [Wireframes](https://github.com/brainzilla79/etsy-clone/wiki/Wireframes)
+* [State Shape](https://github.com/brainzilla79/etsy-clone/wiki/state-shape)
