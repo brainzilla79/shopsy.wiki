@@ -1,4 +1,3 @@
-Welcome to the etsy-clone wiki!
 
 # Etsy Clone Proposal
 ***
@@ -6,3 +5,5 @@ Welcome to the etsy-clone wiki!
 * [MVP list](https://github.com/brainzilla79/etsy-clone/wiki/MVP-list)
 * [Component Hierarchy](https://github.com/brainzilla79/etsy-clone/wiki/Component-Hierarchy)
 * [Database Schema](https://github.com/brainzilla79/etsy-clone/wiki/Database-Schema)
+* [Routes](https://github.com/brainzilla79/etsy-clone/wiki/Routes)Welcome to the etsy-clone wiki!
+
