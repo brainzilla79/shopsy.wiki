@@ -7,4 +7,4 @@ Welcome to the etsy-clone wiki!
 * [Component Hierarchy](https://github.com/brainzilla79/etsy-clone/wiki/Component-Hierarchy)
 * [Database Schema](https://github.com/brainzilla79/etsy-clone/wiki/Database-Schema)
 * [Routes](https://github.com/brainzilla79/etsy-clone/wiki/Routes)
-
+* [Wireframes](https://github.com/brainzilla79/etsy-clone/wiki/Wireframes)
