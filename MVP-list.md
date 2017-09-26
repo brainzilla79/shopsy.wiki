@@ -19,8 +19,8 @@
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate feature
 
-## 6. Comments / Reviews
-  * Users can comment on and review products
+## 6. Comments 
+  * Users can comment on products
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate feature
